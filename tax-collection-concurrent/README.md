@@ -10,3 +10,6 @@
 
 
 **tech stack**: go/python, fastapi, redis, nginx
+## Run the examples
+
+From this directory, use `go run .` for the tax collector or `go run ./cmd/vault` for the standalone counter. Run `go test ./...` to check concurrent deposits and window rollover.
